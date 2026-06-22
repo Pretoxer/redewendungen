@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#b8860b">
+  <title>Redewendung des Tages</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Redewendung des Tages</h1>
+    <div class="subtitle" id="subtitle">Jeden Tag eine neue entdecken</div>
+  </header>
+
+  <main id="main"></main>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <nav>
+    <button data-view="today" class="active" onclick="switchView('today')">
+      <span class="nav-icon">📖</span>
+      Heute
+    </button>
+    <button data-view="list" onclick="switchView('list')">
+      <span class="nav-icon">📋</span>
+      Liste
+    </button>
+    <button data-view="favorites" onclick="switchView('favorites')">
+      <span class="nav-icon">⭐</span>
+      Favoriten
+    </button>
+  </nav>
+
+  <script src="redewendungen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
