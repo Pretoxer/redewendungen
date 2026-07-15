@@ -1,4 +1,4 @@
-const CACHE_NAME = 'redewendungen-v2';
+const CACHE_NAME = 'redewendungen-v3';
 const ASSETS = [
   './',
   './index.html',
