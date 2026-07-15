@@ -178,6 +178,14 @@ function render() {
   document.querySelectorAll('nav button').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.view === state.view);
   });
+
+  if (state.view === 'list') {
+    const input = main.querySelector('.search-bar input');
+    if (input && state.searchQuery) {
+      input.focus();
+      input.setSelectionRange(input.value.length, input.value.length);
+    }
+  }
 }
 
 function switchView(view) {
